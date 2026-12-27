@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "PixelVault",
+  "version": "0.1.1",
+  "identifier": "com.superjunjie.pixelvault",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://127.0.0.1:1421",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "像素密匣 · PixelVault",
+        "width": 1280,
+        "height": 860,
+        "minWidth": 1060,
+        "minHeight": 740,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Utility",
+    "shortDescription": "把文件与代码仓库加密藏进图片",
+    "longDescription": "像素密匣是一款本地优先的图片隐写工具：将文档或代码仓库压缩并用 Argon2id + XChaCha20-Poly1305 加密，再分片藏入一张或多张无损 PNG 图片。",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}
+
